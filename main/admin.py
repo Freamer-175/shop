@@ -21,4 +21,4 @@ class OrderAdmin(admin.ModelAdmin):
     search_fields = ('first_name', 'phone', 'city')
     inlines = [OrderItemInline]
 
-admin.site.register(Product)
+admin.site.register(Product, ProductAdmin)
