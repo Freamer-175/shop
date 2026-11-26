@@ -115,12 +115,12 @@
 
     </div>
 
-    <!-- БЛОК ОПИСУ ТОВАРУ ЗНИЗУ -->
+    <!-- ЄДИНИЙ БЛОК ХАРАКТЕРИСТИК ЗНИЗУ -->
     <div class="row mt-5">
         <div class="col-12">
             <div class="p-4 bg-black rounded-3 border border-secondary">
-                <h3 class="fw-bold text-white mb-3 border-bottom border-secondary pb-2">Опис {{ product.title }}</h3>
-                <p class="text-secondary fs-5 lh-base">{{ product.description }}</p>
+                <h3 class="fw-bold text-white mb-3 border-bottom border-secondary pb-2">Характеристики {{ product.title }}</h3>
+                <div class="text-secondary fs-6" style="white-space: pre-line; line-height: 1.8;">{{ product.description }}</div>
             </div>
         </div>
     </div>
